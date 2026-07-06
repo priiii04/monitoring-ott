@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+pytrends
+feedparser
+google-api-python-client
+praw
